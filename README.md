@@ -15,5 +15,6 @@ I'm a web developer with over two years of experience in landing pages and web a
 
 ### Connect
 <a href="https://www.linkedin.com/in/juan-marcos-speroni/">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.juansperoni.com/">
+  <img src ="https://img.shields.io/badge/website-%23.svg?&style=for-the-badge&logo=www&logoColor=white%22&color=black" alt="website"></a>
